@@ -1,13 +1,9 @@
 ## Hi, I'm Noah
 
-Senior computer science student at the University of Illinois Chicago, graduating in May 2027. I build backend, infrastructure, security, and applied-AI systems.
+I'm a computer science senior at the University of Illinois Chicago, graduating in **May 2027**. I'm looking for new grad software engineering roles in backend systems, infrastructure and applied AI.
 
-- Undergraduate Researcher at UIC's Electronic Visualization Laboratory
-- Software Engineer at Blaine County Gaming Network
-- Previous Software Engineering Intern at Meta
+- **[UIC EVL](https://www.evl.uic.edu/)** · I'm building AskGeorge to help researchers find collaborators. I also built a dashboard that lets lab staff prepare 15 NVIDIA Jetson nodes for reimaging in one step.
+- **[BCGN](https://bcgn.net/)** · I build tools for gaming communities, including a Discord assistant and the server browser for [BlaineLink](https://bcgn.net/blaine-link).
+- **Meta** · As a software engineering intern, I built [Campus Connect](https://github.com/npyrz/Campus-Connect) and worked on a production dashboard for debugging wearable devices.
 
-### Building now
-
-- **[Cuesheet](https://github.com/npyrz/Cuesheet/tree/beta)** — a cross-platform desktop app for coordinating Claude Code, Codex, and Ollama with role/path permissions, review gates, durable queues, and SQLite run history.
-- **[Orbit Chat](https://github.com/orbit-chat/orbit-chat)** — an end-to-end encrypted Electron messenger; I lead client cryptography and server data-model work on a two-person team.
-- **AskGeorge** — an in-progress agentic RAG assistant ingesting public research data from Argonne's ALCF and UIC departments.
+**I work with** Python, Go, TypeScript, C++, React, Node.js, PostgreSQL, Docker and Linux.
